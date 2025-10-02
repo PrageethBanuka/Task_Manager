@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Task App (UI)</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+        :root {
+            --bg: #0f1115;
+            --panel: #1c222b;
+            --accent: #4f8bff;
+            --accent-grad: linear-gradient(135deg,#4f8bff,#8f6bff);
+            --text: #eef3f8;
+            --muted: #8ea1b5;
+            --danger: #ff5468;
+            --radius: 12px;
+            --shadow: 0 4px 12px -2px rgba(0,0,0,.5),0 2px 4px -1px rgba(0,0,0,.3);
+            font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,"Helvetica Neue",Arial,sans-serif;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: radial-gradient(circle at 25% 15%, #18202a, #0d1217);
+            color: var(--text);
+            -webkit-font-smoothing: antialiased;
+            padding: clamp(1rem,2vw,2rem);
+        }
+        h1 {
+            font-size: clamp(1.9rem, 2.6vw, 2.6rem);
+            letter-spacing: .5px;
+            margin: 0 0 1.2rem;
+            background: linear-gradient(90deg,#b5ccff,#ffffff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .app {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .panel {
+            background: var(--panel);
+            padding: 1.4rem clamp(1rem,1.8vw,1.8rem);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(12px) saturate(150%);
+            border: 1px solid #26313f;
+        }
+        form {
+            display: flex;
+            gap: .75rem;
+            flex-wrap: wrap;
+            margin: 0 0 1.4rem;
+        }
+        input[type=text] {
+            flex: 1 1 240px;
+            background: #12171d;
+            border: 1px solid #2b3947;
+            color: var(--text);
+            padding: .8rem 1rem;
+            font-size: .95rem;
+            border-radius: 10px;
+            outline: none;
+            transition: border .15s, background .25s;
+        }
+        input[type=text]::placeholder { color: #586779; }
+        input[type=text]:focus {
+            border-color: #4f8bff;
+            background: #161d25;
+        }
+        button {
+            position: relative;
+            background: var(--accent-grad);
+            color: #fff;
+            border: none;
+            padding: .85rem 1.35rem;
+            font-weight: 600;
+            font-size: .95rem;
+            border-radius: 10px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: .55rem;
+            box-shadow: 0 4px 14px -4px rgba(79,139,255,.55);
+            transition: transform .18s, box-shadow .18s, filter .25s;
+        }
+        button:disabled {
+            opacity: .55;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+        button:not(:disabled):active { transform: translateY(2px); }
+        button:not(:disabled):hover {
+            filter: brightness(1.07);
+            box-shadow: 0 6px 18px -6px rgba(79,139,255,.6);
+        }
+        .spinner {
+            width: 16px; height: 16px;
+            border: 3px solid rgba(255,255,255,.35);
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin .7s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+            gap: .9rem;
+        }
+        li {
+            background: #151b22;
+            border: 1px solid #24303d;
+            padding: .85rem 2.4rem .85rem 1rem;
+            border-radius: 10px;
+            font-size: .9rem;
+            line-height: 1.3;
+            position: relative;
+            overflow: hidden;
+        }
+        .del-btn {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            border: 1px solid #2b3947;
+            background: #1e252d;
+            color: #ff6b7b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .85rem;
+            cursor: pointer;
+            transition: background .15s, color .15s, transform .15s;
+        }
+        .del-btn:hover { background:#2a333d; color:#ff8090; }
+        .del-btn:active { transform: scale(.9); }
+        li::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(120deg,rgba(79,139,255,.07),transparent 40%),
+                linear-gradient(180deg,rgba(255,255,255,.04),transparent);
+            pointer-events: none;
+        }
+        .empty {
+            padding: 1rem;
+            text-align: center;
+            color: var(--muted);
+            font-size: .9rem;
+            grid-column: 1 / -1;
+            opacity: .8;
+        }
+        .status {
+            min-height: 1.2rem;
+            font-size: .8rem;
+            margin-bottom: .3rem;
+        }
+        .status.error { color: var(--danger); }
+        .status.success { color: #5ddf8f; }
+        .fade-in { animation: fade .35s ease; }
+        @keyframes fade { from { opacity: 0; transform: translateY(4px);} }
+        .section-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin: 0 0 .8rem;
+            letter-spacing: .5px;
+            color: #d9e6f5;
+            display: flex;
+            align-items: center;
+            gap: .5rem;
+        }
+        .section-title span {
+            display: inline-block;
+            width: 6px; height: 6px;
+            background: var(--accent-grad);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(79,139,255,.15);
+        }
+        footer {
+            margin: 2.2rem auto 0;
+            text-align: center;
+            font-size: .7rem;
+            color: #566778;
+            max-width: 760px;
+        }
+        a { color: #9bbdff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 560px) {
+            ul { grid-template-columns: 1fr 1fr; }
+            li { font-size: .82rem; }
+        }
+        @media (max-width: 420px) {
+            ul { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="app">
+    <h1>Task App</h1>
+    <div class="panel">
+        <form id="taskForm" autocomplete="off">
+            <input id="title" type="text" placeholder="What needs to be done?" maxlength="140" required />
+            <button id="addBtn" type="submit">
+                <span class="btn-label">Add Task</span>
+                <span class="spinner" style="display:none"></span>
+            </button>
+        </form>
+        <div id="status" class="status" aria-live="polite"></div>
+        <div class="section-title"><span></span>Tasks</div>
+        <ul id="tasks" aria-live="polite"></ul>
+    </div>
+    <footer>
+        Sample Task UI • Refresh-safe • Minimal API client
+    </footer>
+</div>
+
+<script>
+    const tasksUl = document.getElementById('tasks');
+    const form = document.getElementById('taskForm');
+    const titleInput = document.getElementById('title');
+    const addBtn = document.getElementById('addBtn');
+    const btnLabel = addBtn.querySelector('.btn-label');
+    const spinner = addBtn.querySelector('.spinner');
+    const statusEl = document.getElementById('status');
+
+    function setStatus(msg, type = '') {
+        statusEl.textContent = msg || '';
+        statusEl.className = 'status' + (type ? ' ' + type : '');
+    }
+
+    async function refresh() {
+        try {
+            const res = await fetch('/tasks', { headers: { 'Accept': 'application/json' } });
+            if (!res.ok) throw new Error('Fetch failed: ' + res.status);
+            const list = await res.json();
+            renderTasks(list);
+            if (!list.length) {
+                setStatus('No tasks yet. Add one above.');
+            } else {
+                setStatus('');
+            }
+        } catch (e) {
+            setStatus('Error loading tasks: ' + e.message, 'error');
+        }
+    }
+
+    function renderTasks(list) {
+        tasksUl.innerHTML = '';
+        if (!list.length) {
+            const empty = document.createElement('div');
+            empty.className = 'empty fade-in';
+            empty.textContent = 'Nothing here yet.';
+            tasksUl.appendChild(empty);
+            return;
+        }
+        list.forEach(t => {
+            const li = document.createElement('li');
+            li.className = 'fade-in';
+            li.setAttribute('data-id', t.id);
+            li.textContent = t.title ?? '(untitled)';
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'del-btn';
+            btn.title = 'Delete task';
+            btn.innerHTML = '✕';
+            btn.addEventListener('click', async (e) => {
+                e.stopPropagation();
+                await deleteTask(t.id, li, btn);
+            });
+            li.appendChild(btn);
+            tasksUl.appendChild(li);
+        });
+    }
+
+    async function addTask(title) {
+        // Try JSON POST first; if it fails with 415/400 fallback to query param approach
+        try {
+            const res = await fetch('/tasks', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ title })
+            });
+            if (res.ok) return true;
+            if ([400,415,404].includes(res.status)) {
+                // Fallback legacy style
+                const legacy = await fetch('/tasks?title=' + encodeURIComponent(title), { method: 'POST' });
+                if (!legacy.ok) throw new Error('Add failed: ' + legacy.status);
+                return true;
+            }
+            throw new Error('Add failed: ' + res.status);
+        } catch (e) {
+            throw e;
+        }
+    }
+
+    function setLoading(isLoading) {
+        addBtn.disabled = isLoading;
+        spinner.style.display = isLoading ? 'inline-block' : 'none';
+        btnLabel.style.visibility = isLoading ? 'hidden' : 'visible';
+        if (isLoading) {
+            addBtn.classList.add('loading');
+        } else {
+            addBtn.classList.remove('loading');
+        }
+    }
+
+    async function deleteTask(id, liEl, btn) {
+        const original = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<span style="font-size:10px;">…</span>';
+        try {
+            const res = await fetch('/tasks/' + id, { method: 'DELETE' });
+            if (!res.ok && res.status !== 204) throw new Error('Delete failed: ' + res.status);
+            // Optimistic remove
+            liEl.style.transition = 'opacity .25s, transform .25s';
+            liEl.style.opacity = '0';
+            liEl.style.transform = 'translateY(-6px)';
+            setTimeout(() => {
+                liEl.remove();
+                if (!tasksUl.querySelector('li')) {
+                    renderTasks([]);
+                }
+            }, 250);
+            setStatus('Task deleted.', 'success');
+        } catch (e) {
+            setStatus(e.message || 'Delete failed', 'error');
+            btn.disabled = false;
+            btn.innerHTML = original;
+        }
+    }
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const title = titleInput.value.trim();
+        if (!title) {
+            setStatus('Please enter a task title.', 'error');
+            titleInput.focus();
+            return;
+        }
+        setStatus('');
+        setLoading(true);
+        try {
+            await addTask(title);
+            titleInput.value = '';
+            setStatus('Task added.', 'success');
+            await refresh();
+            titleInput.focus();
+        } catch (err) {
+            setStatus(err.message || 'Failed to add task.', 'error');
+        } finally {
+            setLoading(false);
+        }
+    });
+
+    // Keyboard shortcut: Ctrl/Cmd + Enter adds when focused anywhere
+    document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+            if (!addBtn.disabled) form.requestSubmit();
+        }
+    });
+
+    // Initial load
+    refresh();
+</script>
+</body>
+</html>
