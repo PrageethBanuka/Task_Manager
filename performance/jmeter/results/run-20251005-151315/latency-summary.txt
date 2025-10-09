@@ -1,0 +1,4 @@
+AVG_MS=1.60
+P95_MS=2
+P99_MS=12
+SAMPLES=      20

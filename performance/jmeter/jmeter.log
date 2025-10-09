@@ -1,0 +1,434 @@
+2025-10-05 16:53:19,858 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Loading user properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/user.properties
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Loading system properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/system.properties
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Setting JMeter property: THREADS=100
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Setting JMeter property: LOOPS=5
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Setting JMeter property: RAMP=10
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Setting JMeter property: BASE_HOST=localhost
+2025-10-05 16:53:19,885 INFO o.a.j.JMeter: Setting JMeter property: BASE_PORT=9090
+2025-10-05 16:53:19,886 INFO o.a.j.JMeter: Setting JMeter property: PROTOCOL=http
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: Version 5.6.3
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: java.version=21.0.8
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: os.name=Mac OS X
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: os.arch=aarch64
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: os.version=26.0
+2025-10-05 16:53:19,889 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-10-05 16:53:19,890 INFO o.a.j.JMeter: java.awt.headless=true
+2025-10-05 16:53:19,890 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-10-05 16:53:19,890 INFO o.a.j.JMeter: Available Processors =10
+2025-10-05 16:53:19,896 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-10-05 16:53:19,896 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-10-05 16:53:19,896 INFO o.a.j.JMeter: JMeterHome=/opt/homebrew/Cellar/jmeter/5.6.3/libexec
+2025-10-05 16:53:19,896 INFO o.a.j.JMeter: user.dir  =/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter
+2025-10-05 16:53:19,897 INFO o.a.j.JMeter: PWD       =/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter
+2025-10-05 16:53:19,900 INFO o.a.j.JMeter: IP: 127.0.0.1 Name: Banukas-MacBook-Pro.local FullName: localhost
+2025-10-05 16:53:19,908 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report'
+2025-10-05 16:53:19,910 INFO o.a.j.s.FileServer: Default base='/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter'
+2025-10-05 16:53:19,911 INFO o.a.j.s.FileServer: Set new base='/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter'
+2025-10-05 16:53:20,021 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-10-05 16:53:20,047 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-10-05 16:53:20,049 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-10-05 16:53:20,050 INFO o.a.j.s.SaveService: Loading file: task-api-testplan.jmx
+2025-10-05 16:53:20,092 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-05 16:53:20,092 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-05 16:53:20,092 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-05 16:53:20,092 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-05 16:53:20,092 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-10-05 16:53:20,092 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-10-05 16:53:20,113 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-10-05 16:53:20,116 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-10-05 16:53:20,116 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results/run-20251005-165319/raw.jtl
+2025-10-05 16:53:20,116 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/reportgenerator.properties
+2025-10-05 16:53:20,116 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-10-05 16:53:20,118 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-10-05 16:53:20,119 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-10-05 16:53:20,119 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-10-05 16:53:20,119 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-10-05 16:53:20,120 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-10-05 16:53:20,120 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-10-05 16:53:20,120 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-10-05 16:53:20,120 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-10-05 16:53:20,120 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-10-05 16:53:20,122 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,122 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,122 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,122 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,122 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,122 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-10-05 16:53:20,123 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-10-05 16:53:20,124 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-10-05 16:53:20,124 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-10-05 16:53:20,132 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-10-05 16:53:20,133 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-10-05 16:53:20,133 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-10-05 16:53:20,136 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-10-05 16:53:20,136 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-10-05 16:53:20,173 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-10-05 16:53:20,228 INFO o.a.j.JMeter: Running test (1759663400227)
+2025-10-05 16:53:20,237 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Ramp Users
+2025-10-05 16:53:20,237 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Ramp Users.
+2025-10-05 16:53:20,237 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-10-05 16:53:20,237 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2025-10-05 16:53:20,241 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-1
+2025-10-05 16:53:20,252 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Banukas-MacBook-Pro.local
+2025-10-05 16:53:20,256 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-10-05 16:53:20,257 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-10-05 16:53:20,257 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-10-05 16:53:20,257 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-10-05 16:53:20,257 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-10-05 16:53:20,258 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-10-05 16:53:20,258 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-10-05 16:53:20,341 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-2
+2025-10-05 16:53:20,439 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-3
+2025-10-05 16:53:20,539 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-4
+2025-10-05 16:53:20,610 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-2
+2025-10-05 16:53:20,610 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-2
+2025-10-05 16:53:20,619 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-1
+2025-10-05 16:53:20,619 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-1
+2025-10-05 16:53:20,620 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-3
+2025-10-05 16:53:20,620 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-3
+2025-10-05 16:53:20,633 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-4
+2025-10-05 16:53:20,633 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-4
+2025-10-05 16:53:20,643 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-5
+2025-10-05 16:53:20,674 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-5
+2025-10-05 16:53:20,674 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-5
+2025-10-05 16:53:20,743 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-6
+2025-10-05 16:53:20,777 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-6
+2025-10-05 16:53:20,777 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-6
+2025-10-05 16:53:20,841 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-7
+2025-10-05 16:53:20,875 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-7
+2025-10-05 16:53:20,875 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-7
+2025-10-05 16:53:20,941 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-8
+2025-10-05 16:53:20,969 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-8
+2025-10-05 16:53:20,969 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-8
+2025-10-05 16:53:21,042 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-9
+2025-10-05 16:53:21,071 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-9
+2025-10-05 16:53:21,071 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-9
+2025-10-05 16:53:21,142 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-10
+2025-10-05 16:53:21,173 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-10
+2025-10-05 16:53:21,173 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-10
+2025-10-05 16:53:21,243 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-11
+2025-10-05 16:53:21,273 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-11
+2025-10-05 16:53:21,273 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-11
+2025-10-05 16:53:21,341 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-12
+2025-10-05 16:53:21,372 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-12
+2025-10-05 16:53:21,372 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-12
+2025-10-05 16:53:21,442 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-13
+2025-10-05 16:53:21,472 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-13
+2025-10-05 16:53:21,472 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-13
+2025-10-05 16:53:21,542 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-14
+2025-10-05 16:53:21,566 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-14
+2025-10-05 16:53:21,566 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-14
+2025-10-05 16:53:21,642 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-15
+2025-10-05 16:53:21,667 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-15
+2025-10-05 16:53:21,667 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-15
+2025-10-05 16:53:21,743 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-16
+2025-10-05 16:53:21,768 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-16
+2025-10-05 16:53:21,768 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-16
+2025-10-05 16:53:21,842 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-17
+2025-10-05 16:53:21,868 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-17
+2025-10-05 16:53:21,868 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-17
+2025-10-05 16:53:21,942 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-18
+2025-10-05 16:53:21,968 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-18
+2025-10-05 16:53:21,968 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-18
+2025-10-05 16:53:22,042 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-19
+2025-10-05 16:53:22,066 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-19
+2025-10-05 16:53:22,066 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-19
+2025-10-05 16:53:22,143 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-20
+2025-10-05 16:53:22,169 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-20
+2025-10-05 16:53:22,170 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-20
+2025-10-05 16:53:22,242 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-21
+2025-10-05 16:53:22,268 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-21
+2025-10-05 16:53:22,269 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-21
+2025-10-05 16:53:22,341 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-22
+2025-10-05 16:53:22,367 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-22
+2025-10-05 16:53:22,367 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-22
+2025-10-05 16:53:22,442 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-23
+2025-10-05 16:53:22,466 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-23
+2025-10-05 16:53:22,466 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-23
+2025-10-05 16:53:22,539 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-24
+2025-10-05 16:53:22,567 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-24
+2025-10-05 16:53:22,567 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-24
+2025-10-05 16:53:22,642 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-25
+2025-10-05 16:53:22,666 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-25
+2025-10-05 16:53:22,666 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-25
+2025-10-05 16:53:22,742 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-26
+2025-10-05 16:53:22,769 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-26
+2025-10-05 16:53:22,769 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-26
+2025-10-05 16:53:22,842 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-27
+2025-10-05 16:53:22,867 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-27
+2025-10-05 16:53:22,867 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-27
+2025-10-05 16:53:22,943 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-28
+2025-10-05 16:53:22,965 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-28
+2025-10-05 16:53:22,965 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-28
+2025-10-05 16:53:23,043 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-29
+2025-10-05 16:53:23,074 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-29
+2025-10-05 16:53:23,074 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-29
+2025-10-05 16:53:23,142 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-30
+2025-10-05 16:53:23,169 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-30
+2025-10-05 16:53:23,169 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-30
+2025-10-05 16:53:23,242 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-31
+2025-10-05 16:53:23,270 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-31
+2025-10-05 16:53:23,270 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-31
+2025-10-05 16:53:23,342 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-32
+2025-10-05 16:53:23,370 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-32
+2025-10-05 16:53:23,370 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-32
+2025-10-05 16:53:23,442 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-33
+2025-10-05 16:53:23,468 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-33
+2025-10-05 16:53:23,468 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-33
+2025-10-05 16:53:23,542 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-34
+2025-10-05 16:53:23,572 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-34
+2025-10-05 16:53:23,572 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-34
+2025-10-05 16:53:23,641 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-35
+2025-10-05 16:53:23,670 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-35
+2025-10-05 16:53:23,670 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-35
+2025-10-05 16:53:23,743 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-36
+2025-10-05 16:53:23,787 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-36
+2025-10-05 16:53:23,787 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-36
+2025-10-05 16:53:23,842 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-37
+2025-10-05 16:53:23,867 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-37
+2025-10-05 16:53:23,867 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-37
+2025-10-05 16:53:23,942 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-38
+2025-10-05 16:53:23,968 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-38
+2025-10-05 16:53:23,968 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-38
+2025-10-05 16:53:24,042 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-39
+2025-10-05 16:53:24,073 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-39
+2025-10-05 16:53:24,073 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-39
+2025-10-05 16:53:24,142 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-40
+2025-10-05 16:53:24,168 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-40
+2025-10-05 16:53:24,168 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-40
+2025-10-05 16:53:24,242 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-41
+2025-10-05 16:53:24,269 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-41
+2025-10-05 16:53:24,269 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-41
+2025-10-05 16:53:24,338 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-42
+2025-10-05 16:53:24,367 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-42
+2025-10-05 16:53:24,367 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-42
+2025-10-05 16:53:24,443 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-43
+2025-10-05 16:53:24,470 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-43
+2025-10-05 16:53:24,470 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-43
+2025-10-05 16:53:24,542 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-44
+2025-10-05 16:53:24,567 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-44
+2025-10-05 16:53:24,568 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-44
+2025-10-05 16:53:24,642 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-45
+2025-10-05 16:53:24,669 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-45
+2025-10-05 16:53:24,669 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-45
+2025-10-05 16:53:24,741 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-46
+2025-10-05 16:53:24,768 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-46
+2025-10-05 16:53:24,768 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-46
+2025-10-05 16:53:24,837 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-47
+2025-10-05 16:53:24,865 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-47
+2025-10-05 16:53:24,865 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-47
+2025-10-05 16:53:24,940 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-48
+2025-10-05 16:53:24,970 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-48
+2025-10-05 16:53:24,970 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-48
+2025-10-05 16:53:25,043 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-49
+2025-10-05 16:53:25,072 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-49
+2025-10-05 16:53:25,072 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-49
+2025-10-05 16:53:25,143 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-50
+2025-10-05 16:53:25,165 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-50
+2025-10-05 16:53:25,165 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-50
+2025-10-05 16:53:25,242 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-51
+2025-10-05 16:53:25,268 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-51
+2025-10-05 16:53:25,268 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-51
+2025-10-05 16:53:25,342 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-52
+2025-10-05 16:53:25,372 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-52
+2025-10-05 16:53:25,372 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-52
+2025-10-05 16:53:25,442 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-53
+2025-10-05 16:53:25,468 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-53
+2025-10-05 16:53:25,468 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-53
+2025-10-05 16:53:25,542 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-54
+2025-10-05 16:53:25,570 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-54
+2025-10-05 16:53:25,570 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-54
+2025-10-05 16:53:25,643 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-55
+2025-10-05 16:53:25,667 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-55
+2025-10-05 16:53:25,667 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-55
+2025-10-05 16:53:25,742 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-56
+2025-10-05 16:53:25,768 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-56
+2025-10-05 16:53:25,768 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-56
+2025-10-05 16:53:25,842 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-57
+2025-10-05 16:53:25,869 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-57
+2025-10-05 16:53:25,870 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-57
+2025-10-05 16:53:25,942 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-58
+2025-10-05 16:53:25,967 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-58
+2025-10-05 16:53:25,967 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-58
+2025-10-05 16:53:26,038 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-59
+2025-10-05 16:53:26,072 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-59
+2025-10-05 16:53:26,072 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-59
+2025-10-05 16:53:26,137 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-60
+2025-10-05 16:53:26,164 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-60
+2025-10-05 16:53:26,164 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-60
+2025-10-05 16:53:26,243 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-61
+2025-10-05 16:53:26,268 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-61
+2025-10-05 16:53:26,268 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-61
+2025-10-05 16:53:26,342 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-62
+2025-10-05 16:53:26,373 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-62
+2025-10-05 16:53:26,373 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-62
+2025-10-05 16:53:26,438 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-63
+2025-10-05 16:53:26,464 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-63
+2025-10-05 16:53:26,464 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-63
+2025-10-05 16:53:26,538 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-64
+2025-10-05 16:53:26,565 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-64
+2025-10-05 16:53:26,565 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-64
+2025-10-05 16:53:26,638 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-65
+2025-10-05 16:53:26,666 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-65
+2025-10-05 16:53:26,666 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-65
+2025-10-05 16:53:26,742 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-66
+2025-10-05 16:53:26,767 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-66
+2025-10-05 16:53:26,767 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-66
+2025-10-05 16:53:26,842 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-67
+2025-10-05 16:53:26,870 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-67
+2025-10-05 16:53:26,870 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-67
+2025-10-05 16:53:26,939 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-68
+2025-10-05 16:53:26,965 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-68
+2025-10-05 16:53:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-68
+2025-10-05 16:53:27,042 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-69
+2025-10-05 16:53:27,070 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-69
+2025-10-05 16:53:27,070 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-69
+2025-10-05 16:53:27,140 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-70
+2025-10-05 16:53:27,167 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-70
+2025-10-05 16:53:27,168 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-70
+2025-10-05 16:53:27,239 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-71
+2025-10-05 16:53:27,264 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-71
+2025-10-05 16:53:27,265 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-71
+2025-10-05 16:53:27,342 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-72
+2025-10-05 16:53:27,368 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-72
+2025-10-05 16:53:27,368 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-72
+2025-10-05 16:53:27,442 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-73
+2025-10-05 16:53:27,469 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-73
+2025-10-05 16:53:27,469 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-73
+2025-10-05 16:53:27,542 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-74
+2025-10-05 16:53:27,567 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-74
+2025-10-05 16:53:27,567 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-74
+2025-10-05 16:53:27,642 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-75
+2025-10-05 16:53:27,671 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-75
+2025-10-05 16:53:27,671 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-75
+2025-10-05 16:53:27,742 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-76
+2025-10-05 16:53:27,770 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-76
+2025-10-05 16:53:27,770 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-76
+2025-10-05 16:53:27,843 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-77
+2025-10-05 16:53:27,876 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-77
+2025-10-05 16:53:27,876 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-77
+2025-10-05 16:53:27,942 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-78
+2025-10-05 16:53:27,970 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-78
+2025-10-05 16:53:27,970 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-78
+2025-10-05 16:53:28,042 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-79
+2025-10-05 16:53:28,069 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-79
+2025-10-05 16:53:28,069 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-79
+2025-10-05 16:53:28,142 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-80
+2025-10-05 16:53:28,172 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-80
+2025-10-05 16:53:28,172 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-80
+2025-10-05 16:53:28,242 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-81
+2025-10-05 16:53:28,270 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-81
+2025-10-05 16:53:28,270 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-81
+2025-10-05 16:53:28,339 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-82
+2025-10-05 16:53:28,368 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-82
+2025-10-05 16:53:28,368 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-82
+2025-10-05 16:53:28,444 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-83
+2025-10-05 16:53:28,472 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-83
+2025-10-05 16:53:28,472 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-83
+2025-10-05 16:53:28,544 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-84
+2025-10-05 16:53:28,571 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-84
+2025-10-05 16:53:28,571 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-84
+2025-10-05 16:53:28,637 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-85
+2025-10-05 16:53:28,665 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-85
+2025-10-05 16:53:28,665 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-85
+2025-10-05 16:53:28,742 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-86
+2025-10-05 16:53:28,768 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-86
+2025-10-05 16:53:28,768 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-86
+2025-10-05 16:53:28,843 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-87
+2025-10-05 16:53:28,873 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-87
+2025-10-05 16:53:28,873 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-87
+2025-10-05 16:53:28,942 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-88
+2025-10-05 16:53:28,968 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-88
+2025-10-05 16:53:28,968 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-88
+2025-10-05 16:53:29,042 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-89
+2025-10-05 16:53:29,071 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-89
+2025-10-05 16:53:29,071 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-89
+2025-10-05 16:53:29,144 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-90
+2025-10-05 16:53:29,176 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-90
+2025-10-05 16:53:29,176 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-90
+2025-10-05 16:53:29,240 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-91
+2025-10-05 16:53:29,267 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-91
+2025-10-05 16:53:29,267 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-91
+2025-10-05 16:53:29,342 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-92
+2025-10-05 16:53:29,371 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-92
+2025-10-05 16:53:29,372 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-92
+2025-10-05 16:53:29,442 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-93
+2025-10-05 16:53:29,470 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-93
+2025-10-05 16:53:29,470 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-93
+2025-10-05 16:53:29,542 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-94
+2025-10-05 16:53:29,568 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-94
+2025-10-05 16:53:29,568 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-94
+2025-10-05 16:53:29,643 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-95
+2025-10-05 16:53:29,669 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-95
+2025-10-05 16:53:29,669 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-95
+2025-10-05 16:53:29,743 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-96
+2025-10-05 16:53:29,770 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-96
+2025-10-05 16:53:29,770 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-96
+2025-10-05 16:53:29,844 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-97
+2025-10-05 16:53:29,870 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-97
+2025-10-05 16:53:29,870 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-97
+2025-10-05 16:53:29,942 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-98
+2025-10-05 16:53:29,969 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-98
+2025-10-05 16:53:29,969 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-98
+2025-10-05 16:53:30,041 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-99
+2025-10-05 16:53:30,047 INFO o.a.j.r.Summariser: summary +    981 in 00:00:10 =   99.9/s Avg:     3 Min:     1 Max:   220 Err:     0 (0.00%) Active: 1 Started: 99 Finished: 98
+2025-10-05 16:53:30,070 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-99
+2025-10-05 16:53:30,071 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-99
+2025-10-05 16:53:30,142 INFO o.a.j.t.JMeterThread: Thread started: Ramp Users 1-100
+2025-10-05 16:53:30,173 INFO o.a.j.t.JMeterThread: Thread is done: Ramp Users 1-100
+2025-10-05 16:53:30,173 INFO o.a.j.t.JMeterThread: Thread finished: Ramp Users 1-100
+2025-10-05 16:53:30,173 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-10-05 16:53:30,173 INFO o.a.j.r.Summariser: summary +     19 in 00:00:00 =  149.6/s Avg:     2 Min:     1 Max:     5 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2025-10-05 16:53:30,174 INFO o.a.j.r.Summariser: summary =   1000 in 00:00:10 =  100.5/s Avg:     3 Min:     1 Max:   220 Err:     0 (0.00%)
+2025-10-05 16:53:30,174 INFO o.a.j.JMeter: Generating Dashboard
+2025-10-05 16:53:30,174 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-10-05 16:53:30,181 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-10-05 16:53:30,244 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-10-05 16:53:30,244 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-10-05 16:53:30,246 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-10-05 16:53:30,246 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-10-05 16:53:30,248 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-10-05 16:53:30,249 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-10-05 16:53:30,249 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-10-05 16:53:30,249 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-10-05 16:53:30,264 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-10-05 16:53:30,264 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-10-05 16:53:30,264 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-10-05 16:53:30,264 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 7000 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-10-05 16:53:30,270 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 15000 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 3000 samples
+2025-10-05 16:53:30,271 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 1000 samples
+2025-10-05 16:53:30,272 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 1000 samples produced in 78ms on channel 0
+2025-10-05 16:53:30,272 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-10-05 16:53:30,311 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-10-05 16:53:30,311 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-10-05 16:53:30,311 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-10-05 16:53:30,312 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-10-05 16:53:30,312 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to /Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report/statistics.json
+2025-10-05 16:53:30,335 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-10-05 16:53:30,337 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: /Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report
+2025-10-05 16:53:30,392 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: /Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report, creating folder structure
+2025-10-05 16:53:30,394 INFO o.a.j.r.d.TemplateVisitor: Copying folder from '/opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/report-template' to '/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report', got message: /Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report, found non empty folder with following content [/Users/banukarajapaksha/Developer/Projects/QA/demo/performance/jmeter/results/run-20251005-165319/report/statistics.json], will be ignored
+2025-10-05 16:53:30,537 INFO o.a.j.JMeter: Dashboard generated

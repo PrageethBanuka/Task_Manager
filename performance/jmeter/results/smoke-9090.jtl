@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1759510624868,26,GET /tasks,403,Forbidden,Ramp Users 1-1,text,false,Test failed: code expected to contain /200/,1033,124,1,1,http://localhost:8080/tasks,23,0,9
+1759510625028,4,GET /tasks,403,Forbidden,Ramp Users 1-2,text,false,Test failed: code expected to contain /200/,1032,124,1,1,http://localhost:8080/tasks,3,0,0
+1759510625232,6,GET /tasks,403,Forbidden,Ramp Users 1-3,text,false,Test failed: code expected to contain /200/,1033,124,1,1,http://localhost:8080/tasks,6,0,1
+1759510625428,5,GET /tasks,403,Forbidden,Ramp Users 1-4,text,false,Test failed: code expected to contain /200/,1032,124,1,1,http://localhost:8080/tasks,5,0,2
+1759510625627,8,GET /tasks,403,Forbidden,Ramp Users 1-5,text,false,Test failed: code expected to contain /200/,1033,124,1,1,http://localhost:8080/tasks,8,0,1
+1759510645820,17,GET /tasks,403,Forbidden,Ramp Users 1-1,text,false,Test failed: code expected to contain /200/,1032,124,1,1,http://localhost:8080/tasks,15,0,9
+1759510645978,3,GET /tasks,403,Forbidden,Ramp Users 1-2,text,false,Test failed: code expected to contain /200/,1033,124,1,1,http://localhost:8080/tasks,3,0,0
+1759510646180,7,GET /tasks,403,Forbidden,Ramp Users 1-3,text,false,Test failed: code expected to contain /200/,1032,124,1,1,http://localhost:8080/tasks,6,0,2
+1759510646380,7,GET /tasks,403,Forbidden,Ramp Users 1-4,text,false,Test failed: code expected to contain /200/,1033,124,1,1,http://localhost:8080/tasks,7,0,2
+1759510646577,4,GET /tasks,403,Forbidden,Ramp Users 1-5,text,false,Test failed: code expected to contain /200/,1033,124,1,1,http://localhost:8080/tasks,4,0,1
