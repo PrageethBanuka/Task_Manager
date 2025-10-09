@@ -19,8 +19,10 @@ public class AccessLogFilter extends OncePerRequestFilter {
     private static final Logger log = LoggerFactory.getLogger(AccessLogFilter.class);
 
     @Override
-    protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response, FilterChain filterChain)
-            throws ServletException, IOException {
+    protected void doFilterInternal(@org.springframework.lang.NonNull HttpServletRequest request,
+                    @org.springframework.lang.NonNull HttpServletResponse response,
+                    @org.springframework.lang.NonNull FilterChain filterChain)
+        throws ServletException, IOException {
         long start = System.nanoTime();
         String method = request.getMethod();
         String uri = request.getRequestURI();
