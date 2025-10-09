@@ -22,9 +22,12 @@ public class TaskService {
     }
 
     public Task addTask(String title) {
-        validateTitle(title);
-        return repository.save(new Task(title.trim()));
+    validateTitle(title);
+    if (repository.existsByTitle(title.trim())) {
+        throw new IllegalArgumentException("Task title already exists");
     }
+    return repository.save(new Task(title.trim()));
+}
 
     public List<Task> getAllTasks() {
         return repository.findAll();
